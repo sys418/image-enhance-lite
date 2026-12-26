@@ -16,13 +16,13 @@ Enhance anime and photos with on-device AI. Fully offline, no account, no ads.
 - Automatic color fix for photos
 - Built-in demo photo, try it instantly
 - Results saved at 2x size
-- English and Indonesian
 
 Recommended: Anime Strong for illustrations, Photo Natural for people.
 
 ## Download
 
-Download the APK from [Releases](../../releases).
+- **Image Enhance Lite (Fast)** — Waifu2x AI, light and fast: [Download from Releases](https://github.com/sys418/image-enhance-lite/releases/latest)
+- **Image Enhancer Max (Slow)** — RealCUGAN 2x and Real-ESRGAN 4x, maximum detail, heavy edition: [Download Image Enhancer Max](https://visual2026.surge.sh/image-enhancer-max.html)
 
 ## Privacy
 
